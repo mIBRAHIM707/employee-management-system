@@ -5,7 +5,7 @@ package com.company.ems;
 public class Employee {
     static final double BONUS_THRESHOLD = 100_000;
     static final double LOW_BONUS_RATE = 0.10;
-    static final double HIGH_BONUS_RATE = 0.20;
+    static final double HIGH_BONUS_RATE = 0.15;
 
     private final String name;
     private final double monthlySalary;
